@@ -48,3 +48,7 @@
 - Claude Code の `create_trigger` API 経由では、このアカウントの組織設定によりSlackコネクタをRoutineに持たせられなかったため、claude.aiのRoutines画面から手動で作成する必要があります。
 - Slack への投稿権限(Slack コネクタ)をRoutine作成時にONにする必要があります。接続が切れている場合はRoutineが失敗するので、深澤さんのSlack連携が有効な状態を保ってください。
 - 誤判定に気づいた場合は、まず該当週は手動で投稿を修正し、`config/roster.json` や `docs/routine-prompt.md` の判定ロジックの記述を見直してください。
+
+## アマギフ未送付者 毎日DM
+
+案件管理シートから「ヒアリング済・特典3000円・特典送付が済でない人」を毎日抽出し、深澤さんのSlack DMに送るRoutineもこのリポジトリで管理しています。抽出の仕組みと作成手順、プロンプトは [docs/amagift-routine-prompt.md](docs/amagift-routine-prompt.md) を参照してください。
